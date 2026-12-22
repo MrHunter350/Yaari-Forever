@@ -79,7 +79,7 @@ export const DEFAULT_SHEETS: PaperSheet[] = [
     font: "Caveat",
     greeting: "hii babu, bestuuuu",
     body: [
-      "when we meet first time dosen't aspect ke apni friendhsip atli strong banse so I think i'm world luckiest parosn ans for this bigeeessttt tahnkkkkk youuuuuu 💝 to be my Best Frined and come to my life; we don't ke aa life future apne kya layi jaay but one promise i'm alwasy with you, and new year avi gyu che to give blashing to you your all dream comes true",
+      "when we meet first time dosen't aspect ke apni friendhsip atli strong banse so I think i'm world luckiest parosn ans for this bigeeessttt tahnkkkkk youuuuuu twin of my half heart 💝 to be my Best Frined and come to my life; we don't ke aa life future apne kya layi jaay but one promise i'm alwasy with you, and new year avi gyu che to give blashing to you your all dream comes true",
       "hay dude i am so sorry jo mara thi koyi bhul thyi hoyi to and some time hu proper help nathi kari sakyo but please alwasy tari sathe chu and jo help no kari saku to ek good listener saath apis jyare guso ave mood no hoyi so remember me as you want as i am with you but haa kill chori thodik to karis bcoz i am you friend so etlo hak che tane staava no, thodik heran karva no 😂 and advance ma sorry ena mate",
       "Happyyyyy Newwww Yearrrrr"
     ],
